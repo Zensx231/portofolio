@@ -1,0 +1,941 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Website portofolio pribadi dan kumpulan proyek pengembangan web.">
+
+    <title>Personal Portfolio | Fajar Rafli</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                Fajar Rafli<span>.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-label="Buka navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Me</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="theme-toggle" id="themeToggle"
+                            aria-label="Ganti tema">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero-section">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7 hero-content">
+
+                    <span class="hero-label">
+                        <i class="bi bi-circle-fill"></i>
+                        Welcome to My Portfolio
+                    </span>
+
+                    <h1>
+                        Halo, Saya
+                        <span>Fajar Rafli.</span>
+                    </h1>
+
+                    <h2>
+                        I'm a <span id="typingText">Web Developer</span>
+                    </h2>
+
+                    <p>
+                        Saya adalah mahasiswa Sistem Informasi (SI) yang memiliki ketertarikan
+                        dalam bidang teknologi, pemrograman, dan
+                        pengembangan aplikasi. Saya senang mempelajari
+                        hal baru dan membangun solusi digital yang menarik dan membantu banyak orang
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#portfolio" class="btn btn-primary-custom">
+                            Lihat Proyek
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline-custom">
+                            Hubungi Saya
+                        </a>
+
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="https://github.com/Zensx231" target="_blank"
+                            aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/fajar-raffi-83828a3b9/" target="_blank"
+                            aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/jarr______/" target="_blank"
+                            aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-5 text-center">
+
+                    <div class="profile-wrapper">
+
+                        <div class="profile-decoration"></div>
+
+                        <img
+                            src="pp.jpeg"
+                            alt="Foto profil Fajar Rafli"
+                            class="profile-image"
+                            onerror="this.src='https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600'">
+
+                        <div class="profile-badge">
+                            <i class="bi bi-code-slash"></i>
+                            Creative Developer
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section-padding">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-subtitle">Get To Know Me</span>
+
+                <h2>About <span>Me</span></h2>
+
+                <p>Mengenal lebih dekat tentang diri saya</p>
+
+            </div>
+
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-5 mb-4">
+
+                    <div class="about-image-wrapper">
+
+                        <img
+                            src="pp.jpeg"
+                            alt="Foto tentang saya"
+                            class="about-image"
+                            onerror="this.src='https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600'">
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-7">
+
+                    <h3>Mahasiswa Sistem Informasi (SI) & Technology Enthusiast</h3>
+
+                    <p>
+                        Halo! Saya Rafli, seorang mahasiswa Sistem Informasi (SI) yang tertarik
+                        pada dunia teknologi informasi, khususnya
+                        pengembangan website dan aplikasi
+                    </p>
+
+                    <p>
+                        Saya memiliki semangat untuk terus mengembangkan
+                        kemampuan dalam bidang pemrograman, desain
+                        antarmuka, serta pengembangan sistem informasi.
+                        Saya juga senang mengerjakan proyek sebagai
+                        sarana untuk meningkatkan pengalaman dan
+                        kemampuan teknis
+                    </p>
+
+
+                    <div class="about-info">
+
+                        <div class="info-item">
+                            <i class="bi bi-person"></i>
+                            <div>
+                                <strong>Nama</strong>
+                                <span>Fajar Rafli</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-mortarboard"></i>
+                            <div>
+                                <strong>Status</strong>
+                                <span>Mahasiswa</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-laptop"></i>
+                            <div>
+                                <strong>Bidang</strong>
+                                <span>Web Development</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-geo-alt"></i>
+                            <div>
+                                <strong>Lokasi</strong>
+                                <span>Indonesia</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary-custom mt-4">
+                        Let's Talk And Discuss
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section-padding skills-section">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-subtitle">My Abilities</span>
+
+                <h2>My <span>Skills</span></h2>
+
+                <p>Teknologi dan kemampuan yang sedang saya kembangkan</p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+
+                    <div class="skill-card">
+
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <i class="bi bi-filetype-html"></i>
+                            </div>
+
+                            <div>
+                                <h5>HTML5</h5>
+                                <span>Web Structure</span>
+                            </div>
+
+                            <strong>90%</strong>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                    <div class="skill-card">
+
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <i class="bi bi-filetype-css"></i>
+                            </div>
+
+                            <div>
+                                <h5>CSS3</h5>
+                                <span>Web Design</span>
+                            </div>
+
+                            <strong>85%</strong>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                    <div class="skill-card">
+
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <i class="bi bi-filetype-js"></i>
+                            </div>
+
+                            <div>
+                                <h5>JavaScript</h5>
+                                <span>Programming</span>
+                            </div>
+
+                            <strong>65%</strong>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 65%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                    <div class="skill-card">
+
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <i class="bi bi-bootstrap"></i>
+                            </div>
+
+                            <div>
+                                <h5>Bootstrap</h5>
+                                <span>CSS Framework</span>
+                            </div>
+
+                            <strong>35%</strong>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 35%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                    <div class="skill-card">
+
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <i class="bi bi-cup-hot"></i>
+                            </div>
+
+                            <div>
+                                <h5>Java</h5>
+                                <span>Programming Language</span>
+                            </div>
+
+                            <strong>30%</strong>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 30%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                    <div class="skill-card">
+
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <i class="bi bi-phone"></i>
+                            </div>
+
+                            <div>
+                                <h5>Flutter</h5>
+                                <span>Mobile Development</span>
+                            </div>
+
+                            <strong>50%</strong>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 50%"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="section-padding">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-subtitle">My Recent Work</span>
+
+                <h2>My <span>Portfolio</span></h2>
+
+                <p>Beberapa proyek yang pernah saya kerjakan</p>
+
+            </div>
+
+
+            <!-- FILTER BUTTON -->
+            <div class="portfolio-filter text-center">
+
+                <button class="filter-btn active" data-filter="all">
+                    Semua
+                </button>
+
+                <button class="filter-btn" data-filter="web">
+                    Website
+                </button>
+
+                <button class="filter-btn" data-filter="app">
+                    Aplikasi
+                </button>
+
+                <button class="filter-btn" data-filter="desktop">
+                    Desktop
+                </button>
+
+            </div>
+
+
+            <div class="row g-4" id="portfolioContainer">
+
+
+                <!-- PROJECT 1 -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="web">
+
+                    <div class="project-card">
+
+                        <img
+                            src="images/project-1.jpg"
+                            alt="Proyek StepUp"
+                            onerror="this.src='https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700'">
+
+                        <div class="project-content">
+
+                            <span class="project-category">Website</span>
+
+                            <h4>Step by.step - Shoe Store</h4>
+
+                            <p>
+                                Website toko sepatu online dengan tampilan
+                                modern dan fitur katalog produk
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a href="#" class="project-link"
+                                onclick="showProject(event, 'Step by.step - Shoe Store')">
+                                Lihat Detail
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 2 -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="app">
+
+                    <div class="project-card">
+
+                        <img
+                            src="images/project-2.jpg"
+                            alt="Sistem Aplikasi Kantin Kita"
+                            onerror="this.src='https://images.unsplash.com/photo-1551650975-87deedd944c3?w=700'">
+
+                        <div class="project-content">
+
+                            <span class="project-category">Mobile App</span>
+
+                            <h4>Sistem Aplikasi Kantin Kita</h4>
+
+                            <p>
+                                Aplikasi pemesanan makanan dan minuman
+                                untuk mempermudah transaksi kantin
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Firebase</span>
+                            </div>
+
+                            <a href="#" class="project-link"
+                                onclick="showProject(event, 'Sistem Aplikasi Kantin Kita')">
+                                Lihat Detail
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 3 -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="web">
+
+                    <div class="project-card">
+
+                        <img
+                            src="images/project-3.jpg"
+                            alt="Proyek KampusHub"
+                            onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700'">
+
+                        <div class="project-content">
+
+                            <span class="project-category">Website</span>
+
+                            <h4>KampusHub</h4>
+
+                            <p>
+                                Platform marketplace untuk mahasiswa
+                                yang menyediakan produk dan layanan kampus
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a href="#" class="project-link"
+                                onclick="showProject(event, 'KampusHub')">
+                                Lihat Detail
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 4 -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="desktop">
+
+                    <div class="project-card">
+
+                        <img
+                            src="images/project-4.jpg"
+                            alt="Registration System"
+                            onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700'">
+
+                        <div class="project-content">
+
+                            <span class="project-category">Desktop App</span>
+
+                            <h4>Registration System</h4>
+
+                            <p>
+                                Aplikasi desktop untuk melakukan pengelolaan
+                                dan pendaftaran data menggunakan Java
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>NetBeans</span>
+                                <span>Swing</span>
+                            </div>
+
+                            <a href="#" class="project-link"
+                                onclick="showProject(event, 'Registration System')">
+                                Lihat Detail
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 5 -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="web">
+
+                    <div class="project-card">
+
+                        <img
+                            src="images/project-5.jpg"
+                            alt="Website Informasi Wisata"
+                            onerror="this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700'">
+
+                        <div class="project-content">
+
+                            <span class="project-category">Website</span>
+
+                            <h4>Website Informasi Wisata</h4>
+
+                            <p>
+                                Website yang memberikan informasi
+                                destinasi wisata dan tempat menarik
+                            </p>
+
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a href="#" class="project-link"
+                                onclick="showProject(event, 'Website Informasi Wisata')">
+                                Lihat Detail
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-padding contact-section">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-subtitle">Get In Touch</span>
+
+                <h2>Contact <span>Me</span></h2>
+
+                <p>Silakan hubungi saya melalui informasi berikut</p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-lg-5">
+
+                    <div class="contact-info-card">
+
+                        <h3>Mari Terhubung!</h3>
+
+                        <p>
+                            Saya terbuka untuk berdiskusi, berkolaborasi,
+                            dan mengerjakan proyek bersama
+                        </p>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+
+                            <div>
+                                <strong>Email</strong>
+                                <span>fajarraffi45@gmail.com</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-whatsapp"></i>
+                            </div>
+
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <span>+62 857-7217-1332</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+
+                            <div>
+                                <strong>Lokasi</strong>
+                                <span>Indonesia</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-7">
+
+                    <div class="contact-form-card">
+
+                        <form id="contactForm">
+
+                            <div class="row">
+
+                                <div class="col-md-6 mb-3">
+
+                                    <label for="name" class="form-label">
+                                        Nama Lengkap
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="name"
+                                        placeholder="Masukkan nama"
+                                        required>
+
+                                </div>
+
+
+                                <div class="col-md-6 mb-3">
+
+                                    <label for="email" class="form-label">
+                                        Email
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        class="form-control"
+                                        id="email"
+                                        placeholder="Masukkan email"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="subject" class="form-label">
+                                    Subjek
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="subject"
+                                    placeholder="Masukkan subjek"
+                                    required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="message" class="form-label">
+                                    Pesan
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="message"
+                                    rows="5"
+                                    placeholder="Tuliskan pesan..."
+                                    required></textarea>
+
+                            </div>
+
+
+                            <button type="submit" class="btn btn-primary-custom">
+                                Kirim Pesan
+                                <i class="bi bi-send"></i>
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6 text-center text-md-start">
+
+                    <a href="#home" class="footer-brand">
+                        Fajar Rafli<span>.</span>
+                    </a>
+
+                    <p>
+                        Personal Portfolio Website of me
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-6 text-center text-md-end">
+
+                    <div class="footer-social">
+
+                        <a href="https://github.com/" target="_blank"
+                            aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/" target="_blank"
+                            aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/" target="_blank"
+                            aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <hr>
+
+            <p class="copyright">
+                &copy; <span id="year"></span> Fajar Rafli
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" aria-label="Kembali ke atas">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
